@@ -11,6 +11,9 @@ Welcome to the Internet-Programming wiki!
 [My Source Code Directory](https://github.com/shahkhushal/Internet-Programming/) <br>
 [Google](http://www.google.com)
 
-![Google Logo](https://github.com/shahkhushal/Computer-Applications/blob/master/Documentation/download.jpg)
+![_**Google Logo**_](https://github.com/shahkhushal/Computer-Applications/blob/master/Documentation/download.jpg)
 
 ![Google Logo](https://github.com/shahkhushal/Computer-Applications/blob/master/Documentation/download.jpg)
+
+`<html>`
+`</html>`

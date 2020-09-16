@@ -17,11 +17,3 @@ Welcome to the Internet-Programming wiki!
 ![_**Google Logo**_](https://github.com/shahkhushal/Computer-Applications/blob/master/Documentation/download.jpg)
 
 ![Google Logo](https://github.com/shahkhushal/Computer-Applications/blob/master/Documentation/download.jpg)
-
-`<html>' <br>
-'<head>' <br>
-'<title>'My new page</title> <br>
-'</head>' <br>
-'<body>' <br>
-'</body>' <br>
-'</html>` <br>

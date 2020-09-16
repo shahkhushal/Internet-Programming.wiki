@@ -5,11 +5,11 @@ Welcome to the Internet-Programming wiki!
 ![mycode](https://github.com/shahkhushal/Internet-Programming/blob/master/Documentation/pre.png)
 
 # Introduction
-## <html>
-## <head>
-## <Title>
-## <body>
-## <p>
+## html>
+## head
+## Title
+## body
+## p
 
 [My Source Code Directory](https://github.com/shahkhushal/Internet-Programming/) <br>
 [Google](http://www.google.com)
@@ -18,10 +18,10 @@ Welcome to the Internet-Programming wiki!
 
 ![Google Logo](https://github.com/shahkhushal/Computer-Applications/blob/master/Documentation/download.jpg)
 
-`<html> <br>
-<head> <br>
-<title>My new page</title> <br>
-</head> <br>
-<body> <br>
-</body> <br>
-</html>` <br>
+`<html>' <br>
+'<head>' <br>
+'<title>'My new page</title> <br>
+'</head>' <br>
+'<body>' <br>
+'</body>' <br>
+'</html>` <br>

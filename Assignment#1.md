@@ -15,10 +15,10 @@ Welcome to the Internet-Programming wiki!
 
 ![Google Logo](https://github.com/shahkhushal/Computer-Applications/blob/master/Documentation/download.jpg)
 
-`<html>`
-`<head>`
-`<title>My new page</title>`
-`</head>`
-`<body>`
-`</body>`
-`</html>`
+`<html>` <br>
+`<head>` <br>
+`<title>My new page</title>` <br>
+`</head>` <br>
+`<body>` <br>
+`</body>` <br>
+`</html>` <br>
